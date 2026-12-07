@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Flavio Rocha · Geoscientist &amp; GeoAI developer</title>
+  <title>Flávio Rocha · Geoscientist &amp; GeoAI developer</title>
   <meta name="description" content="Geoscientist and GeoAI developer building AI agents for Earth observation and geospatial analysis.">
   <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -24,7 +24,6 @@
   </svg>
 
   <header class="topbar wrap">
-    <a class="brand" href="#top">Flavio Rocha</a>
     <nav aria-label="Main">
       <a href="#projects">Projects</a>
       <a href="https://github.com/fhrochaf">GitHub</a>
@@ -35,7 +34,7 @@
     <section class="hero wrap">
       <div class="hero-text">
         <p class="eyebrow">Engineering geology · Earth observation · AI agents</p>
-        <h1>Flavio Rocha</h1>
+        <h1>Flávio Rocha</h1>
         <p class="lead">Geoscientist and GeoAI developer, building AI agents for Earth observation and geospatial analysis.</p>
         <p>My current projects develop agents with trainable harnesses, in which the prompts, tools and workflow logic around an LLM are optimized from task feedback to improve performance on domain-specific problems such as landslide mapping.</p>
         <div class="actions">
@@ -45,8 +44,8 @@
       </div>
 
       <div class="avatar">
-        <!-- AVATAR: put your photo in assets/img/ and change src below (a square image works best) -->
-        <img src="assets/img/avatar-placeholder.svg" alt="Portrait of Flavio Rocha" width="400" height="400">
+        <!-- AVATAR: transparent square image -->
+        <img src="assets/img/avatar-cutout.png" alt="Flávio Rocha's avatar: a green cartoon creature wearing a field hat with a pick badge" width="720" height="720">
       </div>
     </section>
 
@@ -61,7 +60,7 @@
     <section class="projects" id="projects">
       <div class="wrap">
         <h2>Projects</h2>
-        <p class="section-intro">Agentic pipelines and geospatial tools, mostly around landslides and ground change.</p>
+        <p class="section-intro">Agentic pipelines and geospatial tools, from landslide mapping to ground change and river monitoring.</p>
 
         <article class="project">
           <a class="shot shot-a" href="https://github.com/fhrochaf/AutoLSM-Swarm">
@@ -82,12 +81,38 @@
           <div class="project-body">
             <h3>ReproChecker</h3>
             <p>An agentic pipeline that audits a body of scientific literature for potential reproducibility: are the data obtainable, is the code available, and do the links still work? It keeps a human in the loop with review gates between stages.</p>
-            <p>As a study case, it catalogued over 300 landslide-mapping methods published from 2020 to 2025.</p>
-            <ul class="tags"><li>Python</li><li>LangGraph</li><li>FastAPI</li><li>Open science</li></ul>
+            <ul class="tags"><li>Python</li><li>LangGraph</li><li>Open science</li></ul>
             <p class="links">
               <a href="https://github.com/fhrochaf/ReproChecker">Code</a>
               <a href="https://fhrochaf.github.io/LSM_ReproChecker/">Explore the landslide survey</a>
             </p>
+          </div>
+        </article>
+
+        <article class="project">
+          <a class="shot shot-c" href="https://fhrochaf.github.io/LSM_ReproChecker/">
+            <img src="assets/img/lsm-reprochecker.jpg" alt="LSM ReproChecker website with search, filters and publication cards" loading="lazy" width="1400" height="875">
+          </a>
+          <div class="project-body">
+            <h3>LSM ReproChecker</h3>
+            <p>A searchable survey of automated landslide-mapping publications from 2020 to 2025, built with ReproChecker. It covers 342 papers retrieved from Scopus and shows whether the code and data needed to reproduce each one are available, with filters by status and method type.</p>
+            <ul class="tags"><li>Landslide mapping</li><li>Literature survey</li><li>Open science</li></ul>
+            <p class="links">
+              <a href="https://fhrochaf.github.io/LSM_ReproChecker/">Explore the survey</a>
+              <a href="https://github.com/fhrochaf/LSM_ReproChecker">Code</a>
+            </p>
+          </div>
+        </article>
+
+        <article class="project">
+          <a class="shot shot-d" href="https://github.com/fhrochaf/SNIRH-Water-Station-Distribution">
+            <img src="assets/img/snirh.jpg" alt="Map of river networks upstream of water monitoring stations, coloured by station" loading="lazy" width="872" height="564">
+          </a>
+          <div class="project-body">
+            <h3>SNIRH Water Station Distribution</h3>
+            <p>Analyses how telemetric water stations are distributed across Brazilian sub-basins. It retrieves station data in bulk from the National Water Agency's HidroWeb API, delineates catchments and river networks from elevation models, and represents each network as a graph to trace what lies upstream of every station.</p>
+            <ul class="tags"><li>Python</li><li>Hydrology</li><li>GeoPandas</li><li>NetworkX</li></ul>
+            <p class="links"><a href="https://github.com/fhrochaf/SNIRH-Water-Station-Distribution">Code</a></p>
           </div>
         </article>
 
@@ -108,7 +133,7 @@
 
   <footer>
     <div class="wrap">
-      <p>Flavio Rocha</p>
+      <p>Flávio Rocha</p>
       <p><a href="https://github.com/fhrochaf">github.com/fhrochaf</a></p>
     </div>
   </footer>
