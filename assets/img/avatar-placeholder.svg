@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" role="img" aria-label="Avatar placeholder">
+  <rect width="400" height="400" fill="#d9c7a8"/>
+  <polygon points="0,0 170,0 120,110 0,150" fill="#e4d6bd"/>
+  <polygon points="170,0 400,0 400,120 270,90 120,110" fill="#cdb48d"/>
+  <polygon points="0,290 110,250 230,310 400,260 400,400 0,400" fill="#b98f6b"/>
+  <polygon points="0,350 160,325 290,370 400,335 400,400 0,400" fill="#8f6a50"/>
+  <circle cx="200" cy="165" r="62" fill="#f6f1e7"/>
+  <path d="M92 330c8-62 52-92 108-92s100 30 108 92z" fill="#f6f1e7"/>
+  <text x="200" y="368" text-anchor="middle" font-family="sans-serif" font-size="22" fill="#f6f1e7">your photo here</text>
+</svg>

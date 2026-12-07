@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Flavio Rocha · Geoscientist &amp; GeoAI developer</title>
+  <meta name="description" content="Geoscientist and GeoAI developer building AI agents for Earth observation and geospatial analysis.">
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600&family=Nunito+Sans:opsz,wght@6..12,400;6..12,600;6..12,700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+
+  <!-- Soft irregular polygons behind the content -->
+  <svg class="backdrop" viewBox="0 0 1440 900" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+    <polygon class="p-sand"  points="-60,-40 330,-20 400,170 190,300 -50,230"/>
+    <polygon class="p-clay"  points="1130,40 1370,-30 1500,190 1390,350 1180,260"/>
+    <polygon class="p-ochre" points="1010,420 1120,380 1190,470 1100,560 1000,520"/>
+    <polygon class="p-moss"  points="-70,560 150,480 290,640 200,820 -40,790"/>
+    <polygon class="p-umber" points="1240,690 1480,640 1520,930 1290,950 1190,820"/>
+    <polygon class="p-sand"  points="520,760 760,710 880,860 700,960 540,900"/>
+  </svg>
+
+  <header class="topbar wrap">
+    <a class="brand" href="#top">Flavio Rocha</a>
+    <nav aria-label="Main">
+      <a href="#projects">Projects</a>
+      <a href="https://github.com/fhrochaf">GitHub</a>
+    </nav>
+  </header>
+
+  <main id="top">
+    <section class="hero wrap">
+      <div class="hero-text">
+        <p class="eyebrow">Engineering geology · Earth observation · AI agents</p>
+        <h1>Flavio Rocha</h1>
+        <p class="lead">Geoscientist and GeoAI developer, building AI agents for Earth observation and geospatial analysis.</p>
+        <p>My current projects develop agents with trainable harnesses, in which the prompts, tools and workflow logic around an LLM are optimized from task feedback to improve performance on domain-specific problems such as landslide mapping.</p>
+        <div class="actions">
+          <a class="button" href="#projects">See my projects</a>
+          <a class="button ghost" href="https://github.com/fhrochaf">GitHub profile</a>
+        </div>
+      </div>
+
+      <div class="avatar">
+        <!-- AVATAR: put your photo in assets/img/ and change src below (a square image works best) -->
+        <img src="assets/img/avatar-placeholder.svg" alt="Portrait of Flavio Rocha" width="400" height="400">
+      </div>
+    </section>
+
+    <!-- Strata divider -->
+    <svg class="strata" viewBox="0 0 1440 120" preserveAspectRatio="none" aria-hidden="true">
+      <path fill="#e3d3b5" d="M0 46 150 22 330 52 520 28 760 60 980 26 1180 48 1440 18V120H0Z"/>
+      <path fill="#d4b78e" d="M0 72 200 50 400 80 640 56 860 88 1060 58 1270 76 1440 52V120H0Z"/>
+      <path fill="#b98f6b" d="M0 96 170 80 390 104 610 84 830 108 1080 86 1300 102 1440 84V120H0Z"/>
+      <path class="ground" d="M0 114 240 102 480 116 720 104 960 118 1200 106 1440 114V120H0Z"/>
+    </svg>
+
+    <section class="projects" id="projects">
+      <div class="wrap">
+        <h2>Projects</h2>
+        <p class="section-intro">Agentic pipelines and geospatial tools, mostly around landslides and ground change.</p>
+
+        <article class="project">
+          <a class="shot shot-a" href="https://github.com/fhrochaf/AutoLSM-Swarm">
+            <img src="assets/img/autolsm.jpg" alt="Architecture diagram of the AutoLSM-Swarm agent loop" loading="lazy" width="1800" height="1125">
+          </a>
+          <div class="project-body">
+            <h3>AutoLSM-Swarm</h3>
+            <p>A swarm of LLM agents that reads the landslide-mapping literature and evolves its own segmentation pipelines. Each agent trains and scores a pipeline, learns from a peer review of everyone's results, and rewrites its code, adapting the AgentPSO particle-swarm framework to satellite imagery.</p>
+            <ul class="tags"><li>Python</li><li>LangGraph</li><li>Multi-agent</li><li>Landslide4Sense</li></ul>
+            <p class="links"><a href="https://github.com/fhrochaf/AutoLSM-Swarm">Code</a></p>
+          </div>
+        </article>
+
+        <article class="project">
+          <a class="shot shot-b" href="https://github.com/fhrochaf/ReproChecker">
+            <img src="assets/img/reprochecker.jpg" alt="ReproChecker web interface" loading="lazy" width="1400" height="880">
+          </a>
+          <div class="project-body">
+            <h3>ReproChecker</h3>
+            <p>An agentic pipeline that audits a body of scientific literature for potential reproducibility: are the data obtainable, is the code available, and do the links still work? It keeps a human in the loop with review gates between stages.</p>
+            <p>As a study case, it catalogued over 300 landslide-mapping methods published from 2020 to 2025.</p>
+            <ul class="tags"><li>Python</li><li>LangGraph</li><li>FastAPI</li><li>Open science</li></ul>
+            <p class="links">
+              <a href="https://github.com/fhrochaf/ReproChecker">Code</a>
+              <a href="https://fhrochaf.github.io/LSM_ReproChecker/">Explore the landslide survey</a>
+            </p>
+          </div>
+        </article>
+
+        <article class="project">
+          <a class="shot shot-c" href="https://github.com/fhrochaf/SAR_GSD">
+            <img src="assets/img/sar-gsd.jpg" alt="Ground-change polygons and a transmission line corridor on a 3D terrain view" loading="lazy" width="1231" height="783">
+          </a>
+          <div class="project-body">
+            <h3>SAR_GSD</h3>
+            <p>Detects ground-surface change, such as landslides, erosion and sedimentation, from Sentinel-1 SAR time series, then crosses the results with slope and infrastructure data to assess transmission line corridors.</p>
+            <ul class="tags"><li>Python</li><li>Sentinel-1</li><li>xarray</li><li>Change detection</li></ul>
+            <p class="links"><a href="https://github.com/fhrochaf/SAR_GSD">Code</a></p>
+          </div>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap">
+      <p>Flavio Rocha</p>
+      <p><a href="https://github.com/fhrochaf">github.com/fhrochaf</a></p>
+    </div>
+  </footer>
+
+</body>
+</html>
