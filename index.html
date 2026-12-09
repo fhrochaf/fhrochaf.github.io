@@ -8,21 +8,12 @@
   <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600&family=Nunito+Sans:opsz,wght@6..12,400;6..12,600;6..12,700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Newsreader:opsz,wght@6..72,400;6..72,500&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="assets/css/style.css">
 </head>
 <body>
 
-  <!-- Soft irregular polygons behind the content -->
-  <svg class="backdrop" viewBox="0 0 1440 900" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
-    <polygon class="p-sand"  points="-60,-40 330,-20 400,170 190,300 -50,230"/>
-    <polygon class="p-clay"  points="1130,40 1370,-30 1500,190 1390,350 1180,260"/>
-    <polygon class="p-ochre" points="1010,420 1120,380 1190,470 1100,560 1000,520"/>
-    <polygon class="p-moss"  points="-70,560 150,480 290,640 200,820 -40,790"/>
-    <polygon class="p-umber" points="1240,690 1480,640 1520,930 1290,950 1190,820"/>
-    <polygon class="p-sand"  points="520,760 760,710 880,860 700,960 540,900"/>
-  </svg>
-
+  <div class="terrain">
   <header class="topbar wrap">
     <nav aria-label="Main">
       <a href="#projects">Projects</a>
@@ -30,7 +21,6 @@
     </nav>
   </header>
 
-  <main id="top">
     <section class="hero wrap">
       <div class="hero-text">
         <p class="eyebrow">Engineering geology · Earth observation · AI agents</p>
@@ -48,22 +38,18 @@
         <img src="assets/img/avatar-cutout.png" alt="Flávio Rocha's avatar: a green cartoon creature wearing a field hat with a pick badge" width="720" height="720">
       </div>
     </section>
+  </div>
 
-    <!-- Strata divider -->
-    <svg class="strata" viewBox="0 0 1440 120" preserveAspectRatio="none" aria-hidden="true">
-      <path fill="#e3d3b5" d="M0 46 150 22 330 52 520 28 760 60 980 26 1180 48 1440 18V120H0Z"/>
-      <path fill="#d4b78e" d="M0 72 200 50 400 80 640 56 860 88 1060 58 1270 76 1440 52V120H0Z"/>
-      <path fill="#b98f6b" d="M0 96 170 80 390 104 610 84 830 108 1080 86 1300 102 1440 84V120H0Z"/>
-      <path class="ground" d="M0 114 240 102 480 116 720 104 960 118 1200 106 1440 114V120H0Z"/>
-    </svg>
-
+  <main id="top">
     <section class="projects" id="projects">
       <div class="wrap">
         <h2>Projects</h2>
         <p class="section-intro">Agentic pipelines and geospatial tools, from landslide mapping to ground change and river monitoring.</p>
 
-        <article class="project">
-          <a class="shot shot-a" href="https://github.com/fhrochaf/AutoLSM-Swarm">
+        <div class="cards">
+
+        <article class="project featured">
+          <a class="shot" href="https://github.com/fhrochaf/AutoLSM-Swarm">
             <img src="assets/img/autolsm.jpg" alt="Architecture diagram of the AutoLSM-Swarm agent loop" loading="lazy" width="1800" height="1125">
           </a>
           <div class="project-body">
@@ -75,7 +61,7 @@
         </article>
 
         <article class="project">
-          <a class="shot shot-b" href="https://github.com/fhrochaf/ReproChecker">
+          <a class="shot" href="https://github.com/fhrochaf/ReproChecker">
             <img src="assets/img/reprochecker.jpg" alt="ReproChecker web interface" loading="lazy" width="1400" height="880">
           </a>
           <div class="project-body">
@@ -90,7 +76,7 @@
         </article>
 
         <article class="project">
-          <a class="shot shot-c" href="https://fhrochaf.github.io/LSM_ReproChecker/">
+          <a class="shot" href="https://fhrochaf.github.io/LSM_ReproChecker/">
             <img src="assets/img/lsm-reprochecker.jpg" alt="LSM ReproChecker website with search, filters and publication cards" loading="lazy" width="1400" height="875">
           </a>
           <div class="project-body">
@@ -105,7 +91,7 @@
         </article>
 
         <article class="project">
-          <a class="shot shot-d" href="https://github.com/fhrochaf/SNIRH-Water-Station-Distribution">
+          <a class="shot" href="https://github.com/fhrochaf/SNIRH-Water-Station-Distribution">
             <img src="assets/img/snirh.jpg" alt="Map of river networks upstream of water monitoring stations, coloured by station" loading="lazy" width="872" height="564">
           </a>
           <div class="project-body">
@@ -117,7 +103,7 @@
         </article>
 
         <article class="project">
-          <a class="shot shot-c" href="https://github.com/fhrochaf/SAR_GSD">
+          <a class="shot" href="https://github.com/fhrochaf/SAR_GSD">
             <img src="assets/img/sar-gsd.jpg" alt="Ground-change polygons and a transmission line corridor on a 3D terrain view" loading="lazy" width="1231" height="783">
           </a>
           <div class="project-body">
@@ -127,6 +113,7 @@
             <p class="links"><a href="https://github.com/fhrochaf/SAR_GSD">Code</a></p>
           </div>
         </article>
+        </div>
       </div>
     </section>
   </main>
